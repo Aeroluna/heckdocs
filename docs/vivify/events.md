@@ -346,7 +346,7 @@ instancing shaders" at [Creating shaders that support GPU instancing](https://do
     - `Additive`: Adds a prefab to the currently loaded prefabs.
 - `#!json "colorNotes"`:
     - `#!json "track": string` Only notes on this track(s) will be affected.
-    - `#!json "asset": string` (Optional) File path to the desired prefab. Only applies to directional notes. Sets properties `_Color`, `_Cutout`, and `_CutoutTexOffset`.
+    - `#!json "asset": string` (Optional) File path to the desired prefab. Only applies to directional notes. Sets properties `_Color`, `_Cutout`, `_CutoutTexOffset`, `_ArrowCutout`, and `_ArrowCutoutTexOffset`.
     - `#!json "anyDirectionAsset": string` (Optional) Only applies to dot notes. Sets same properties as directional notes.
     - `#!json "debrisAsset": string` (Optional) Applies to cut debris. Sets properties `_Color`, `_Cutout`, `_CutPlane`, and `_CutoutTexOffset`.
 - `#!json "burstSliders"`:
